@@ -1,12 +1,13 @@
 # Kernelcache Mirror (iOS / iPadOS 27.0 – 27.2.1)
 
-Mirror lưu trữ các file `kernelcache` gốc (`.im4p`) cho **Terminus** trên các bản release chính (`24A437`, `24A446`, `24B119`, `24B156`).
+Public mirror of exact-build Apple `kernelcache` (`.im4p`) images for **Terminus** across release builds `24A437` (27.0), `24A446` (27.0.1), `24B119` (27.2), and `24B156` (27.2.1).
 
 - **Release Tag**: `v1`
-- **Tổng số file đã mirror**: `96 / 96` unique SHA-256
-- **Mẫu URL trực tiếp**: `https://github.com/dsgaming-mrd/kernelcache-mirror/releases/download/v1/<sha256>.im4p`
+- **Total Mirrored Images**: `96 / 96` unique SHA-256 kernelcaches (covering 169 device/build pairs)
+- **Direct Download URL Pattern**:
+  `https://github.com/dsgaming-mrd/kernelcache-mirror/releases/download/v1/<sha256>.im4p`
 
-## Danh sách Kernelcache (GitHub Mirror & Apple CDN)
+## Kernelcache Index (GitHub Mirror & Apple CDN)
 
 | Build | Models | SHA-256 (Manifest) | Size | GitHub Mirror | Apple CDN (IPSW) |
 |---|---|---|---|---|---|
