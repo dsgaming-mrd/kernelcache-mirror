@@ -3,7 +3,7 @@
 Public mirror of exact-build Apple `kernelcache` (`.im4p`) images for **Terminus** across release, RC, Duo, and beta builds.
 
 - **Release Tag**: `v1`
-- **Total Mirrored Images**: `315 / 316` unique SHA-256 kernelcaches
+- **Total Mirrored Images**: `316 / 316` unique SHA-256 kernelcaches
 - **Covered Builds**: `24A435`, `24A437`, `24A446`, `24A5355q`, `24A5370h`, `24A5380h`, `24A5390f`, `24A5408d`, `24A5418b`, `24A5424a`, `24A5430a`, `24A94232`, `24A94425`, `24B115`, `24B119`, `24B156`, `24B5084k`, `24B5089g`, `24B5099f`, `24B5110a`, `24B91020`, `24B91034`
 - **Direct Download URL Pattern**:
   `https://github.com/dsgaming-mrd/kernelcache-mirror/releases/download/v1/<sha256>.im4p`
